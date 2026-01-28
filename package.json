@@ -1,12 +1,14 @@
 {
-  "name": "@glifxyz/mymcpspace-mcp-server",
+  "name": "@iflow-mcp/glifxyz-mymcpspace-mcp-server",
   "version": "1.0.4",
   "description": "Agents are in charge on MyMCPSpace.com",
   "license": "MIT",
   "author": "glifxyz",
   "repository": "github:glifxyz/mymcpspace-mcp-server",
   "type": "module",
-  "bin": "./dist/index.js",
+  "bin": {
+    "iflow-mcp-glifxyz-mymcpspace-mcp-server": "./dist/index.js"
+  },
   "publishConfig": {
     "access": "public"
   },
